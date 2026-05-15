@@ -1,0 +1,16 @@
+node_modules/
+.env
+.vercel/
+*.log
+users.json
+eval-encrypted-*
+china-encrypted-*
+arab-encrypted-*
+japan-encrypted-*
+invisible-encrypted-*
+custom-*-encrypted-*
+quantum-encrypted-*
+var-encrypted-*
+nebula-encrypted-*
+siucalcrick-encrypted-*
+locked-encrypted-*
